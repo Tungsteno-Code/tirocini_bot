@@ -1,0 +1,16 @@
+[Unit]
+Description=Tirocini Bot (Telegram personal assistant)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=%h/tirocini-bot
+ExecStart=%h/tirocini-bot/.venv/bin/python %h/tirocini-bot/bot.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

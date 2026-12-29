@@ -1,0 +1,10 @@
+[Unit]
+Description=Tirocini Bot scheduled scan (alerts, replies, scrapers, AI drafts)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/tirocini-bot
+ExecStart=%h/tirocini-bot/.venv/bin/python %h/tirocini-bot/runner.py --trigger timer
+Environment=PYTHONUNBUFFERED=1

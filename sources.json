@@ -1,0 +1,242 @@
+{
+  "sources": [
+    {
+      "name": "manual_urls",
+      "type": "manual",
+      "enabled": true,
+      "description": "Annunci inviati direttamente da Telegram con /add <url o testo>"
+    },
+    {
+      "name": "gmail_alerts",
+      "type": "email_alert",
+      "enabled": true,
+      "description": "Job alert ricevuti sulla tua Gmail configurata in .env (Indeed, AlmaLaurea, InfoJobs, PoliTo, LinkedIn)"
+    }
+  ],
+  "web_pages": [
+    {
+      "name": "satispay_ashby",
+      "type": "ashby",
+      "company": "Satispay",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/satispay",
+      "max_items": 8,
+      "enabled": true
+    },
+    {
+      "name": "aiko_space",
+      "company": "AIKO Space",
+      "url": "https://aiko-1.jobs.personio.com/",
+      "link_selector": "a[href^='/job/']",
+      "location": "Torino (ibrido)",
+      "filter_keywords": ["turin", "torino", "unsolicited", "intern", "software", "engineer"],
+      "exclude_keywords": ["senior", "toulouse", "business developer"],
+      "fetch_detail": true,
+      "max_items": 5,
+      "company_type": "startup",
+      "notes": "AIKO Space sviluppa software AI per missioni spaziali autonome. Sede: Corso Stati Uniti 45, Torino.",
+      "enabled": true
+    },
+    {
+      "name": "cim40",
+      "company": "CIM 4.0",
+      "url": "https://cim.eu/lavora-con-noi/",
+      "link_selector": "a[href*='/job-position/']",
+      "location": "Torino",
+      "filter_keywords": ["it", "software", "ai", "data", "developer", "engineer", "stage", "tirocinio", "junior"],
+      "exclude_keywords": ["senior", "director", "manager", "administration"],
+      "fetch_detail": true,
+      "max_items": 5,
+      "company_type": "lab",
+      "notes": "CIM 4.0 è il Competence Center nazionale Industria 4.0 con sede a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "csi_piemonte",
+      "company": "CSI Piemonte",
+      "url": "https://www.csipiemonte.it/it/chi-siamo/azienda/lavora-con-noi/avvisi-di-selezione",
+      "link_selector": "a[href*='avvisi_di_selezione/2026/']",
+      "use_href_as_title": true,
+      "location": "Torino",
+      "filter_keywords": ["ict", "it", "software", "dati", "data", "cloud", "cyber", "apprendist", "tirocin", "stage"],
+      "exclude_keywords": ["proroga", "rettifica", "esit", "graduatoria"],
+      "max_items": 6,
+      "company_type": "corporate",
+      "notes": "CSI Piemonte è il consorzio ICT della Pubblica Amministrazione piemontese, con sede a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "eurix_group",
+      "company": "Eurix Group",
+      "url": "https://www.eurixgroup.com/lavora-con-noi/",
+      "location": "Torino",
+      "contact_email": "hr@eurixgroup.com",
+      "company_type": "pmi",
+      "notes": "Eurix Group è una società IT e sviluppo software con sede a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "wezard",
+      "company": "Wezard (Gruppo PRAXI)",
+      "url": "https://www.wezard.it/hiring",
+      "location": "Torino",
+      "contact_email": "hr@wezard.it",
+      "company_type": "pmi",
+      "notes": "Wezard è una software house/digital agency del Gruppo PRAXI con sede a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "dylog",
+      "company": "Dylog Italia",
+      "url": "https://www.dylog.it/lavora-con-noi/",
+      "location": "Torino",
+      "contact_email": "selezione.personale@dylog.it",
+      "company_type": "corporate",
+      "notes": "Dylog Italia è una storica software house torinese di software gestionali e soluzioni digitali.",
+      "enabled": true
+    },
+    {
+      "name": "orbyta",
+      "company": "Orbyta",
+      "url": "https://orbyta.it/career/",
+      "location": "Torino (Piazza Castello)",
+      "contact_email": "hr@orbyta.it",
+      "company_type": "pmi",
+      "notes": "Gruppo Orbyta: consulenza IT e sviluppo software con sede a Torino (Piazza Castello 113).",
+      "enabled": true
+    },
+    {
+      "name": "aizoon",
+      "company": "aizoOn",
+      "url": "https://www.aizoongroup.com/careers",
+      "location": "Torino",
+      "contact_email": "curricula.italia@aizoongroup.com",
+      "company_type": "corporate",
+      "notes": "aizoOn: consulenza tecnologica e ingegneria software con importante sede a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "bbbell",
+      "company": "BBBell",
+      "url": "https://www.bbbell.it/lavora-con-noi/",
+      "location": "Torino (Corso Svizzera 185)",
+      "contact_email": "risorseumane@bbbell.it",
+      "company_type": "pmi",
+      "notes": "Operatore telecomunicazioni e servizi IT avanzati con sede principale a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "sistaar",
+      "company": "Sistaar",
+      "url": "https://www.sistaar.com/",
+      "location": "Torino",
+      "contact_email": "job@sistaar.com",
+      "company_type": "pmi",
+      "notes": "Società di sviluppo software e system integration con sede a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "synesthesia",
+      "company": "Synesthesia",
+      "url": "https://synesthesia.it/chi-siamo/lavora-con-noi/",
+      "location": "Torino",
+      "contact_email": "ciao@synesthesia.it",
+      "company_type": "pmi",
+      "notes": "Digital experience e software company torinese.",
+      "enabled": true
+    },
+    {
+      "name": "enginium",
+      "company": "Enginium",
+      "url": "https://www.enginium.eu/entra-nel-team/",
+      "location": "Torino (Corso Ferrucci 112)",
+      "contact_email": "info@enginium.eu",
+      "company_type": "corporate",
+      "notes": "Società di ingegneria informatica e consulenza IT con sede a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "mc_engineering",
+      "company": "M.C. Engineering",
+      "url": "https://mcengineering.eu/careers/",
+      "location": "Orbassano / area Torino",
+      "contact_email": "info@mcengineering.eu",
+      "company_type": "pmi",
+      "notes": "Società di ingegneria informatica, software e system integration in area Torino.",
+      "enabled": true
+    },
+    {
+      "name": "teoresi",
+      "company": "Teoresi Group",
+      "url": "https://www.teoresigroup.com/career/",
+      "location": "Torino (Via Perugia 24)",
+      "contact_email": "thesisandinternships@teoresigroup.com",
+      "company_type": "corporate",
+      "notes": "Gruppo di ingegneria e sviluppo software con sede principale a Torino. Email dedicata tesi e tirocini: thesisandinternships@teoresigroup.com.",
+      "enabled": true
+    },
+    {
+      "name": "fondazione_isi",
+      "company": "Fondazione ISI",
+      "url": "https://www.isi.it/",
+      "location": "Torino",
+      "contact_email": "isi@isi.it",
+      "company_type": "lab",
+      "notes": "Fondazione ISI: centro di ricerca scientifica in Data Science, Complex Systems e AI con sede a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "clearbox_ai",
+      "company": "Clearbox AI",
+      "url": "https://www.clearbox.ai/about",
+      "location": "Torino (Corso Castelfidardo 30/a)",
+      "contact_email": "info@clearbox.ai",
+      "company_type": "startup",
+      "notes": "Startup deep-tech torinese (incubata I3P) focalizzata su dati sintetici e AI.",
+      "enabled": true
+    },
+    {
+      "name": "plino_ai",
+      "company": "Plino AI",
+      "url": "https://plino.ai/careers",
+      "location": "Torino (I3P PoliTo)",
+      "contact_email": "careers@plino.ai",
+      "company_type": "startup",
+      "notes": "Startup SaaS AI torinese (incubata I3P PoliTo) per controllo di gestione PMI. Autocandidature: CV e lettera motivazionale a careers@plino.ai.",
+      "enabled": true
+    },
+    {
+      "name": "consoft",
+      "company": "Consoft Informatica",
+      "url": "https://consoftinformatica.it/lavora-con-noi/",
+      "location": "Torino",
+      "company_type": "corporate",
+      "notes": "Società ICT e consulenza informatica con sede anche a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "tesisquare",
+      "company": "Tesisquare",
+      "url": "https://www.tesisquare.com/it/careers/",
+      "location": "Torino",
+      "company_type": "corporate",
+      "notes": "Partner tecnologico supply chain digitale con uffici operativi a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "cgm_consulting",
+      "company": "CGM Consulting",
+      "url": "https://www.cgmconsulting.it/lavora-con-noi/",
+      "location": "Torino",
+      "company_type": "pmi",
+      "notes": "Società di consulenza IT e sviluppo software attiva a Torino.",
+      "enabled": true
+    },
+    {
+      "name": "i3p_startups",
+      "type": "i3p",
+      "url": "https://www.i3p.it/startup",
+      "max_items": 35,
+      "enabled": true
+    }
+  ]
+}

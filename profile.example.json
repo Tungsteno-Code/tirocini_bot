@@ -1,0 +1,96 @@
+{
+  "full_name": "Nome Cognome",
+  "email": "nome.cognome@gmail.com",
+  "phone": "+39 300 000 0000",
+  "location": "Torino, Italia",
+  "github_url": "https://github.com/tuo-username",
+  "featured_project": {
+    "name": "Nome Progetto (opzionale)",
+    "url": "https://github.com/tuo-username/progetto",
+    "honest_note": "Breve descrizione onesta del progetto (puoi lasciare vuoto se non vuoi citarlo)."
+  },
+  "education": {
+    "university": "Politecnico di Torino",
+    "degree": "Laurea Triennale in Ingegneria Informatica",
+    "year": 3,
+    "cfu_completed": 100,
+    "coursework": [
+      "Algoritmi e Strutture Dati",
+      "Architettura dei Calcolatori",
+      "Basi di Dati"
+    ]
+  },
+  "target": {
+    "internship_type": "tirocinio curricolare",
+    "internship_hours": 300,
+    "available_from": "fine febbraio",
+    "sectors": ["IT", "software development", "backend", "systems", "automation", "data"],
+    "preferred_location": "Comune di Torino",
+    "accept_wide_relevant_it": true,
+    "keywords_include": [
+      "tirocinio",
+      "curricolare",
+      "stage",
+      "internship",
+      "software",
+      "informatica",
+      "developer",
+      "sviluppo",
+      "backend",
+      "sistemi",
+      "python",
+      "java",
+      "sql",
+      "torino",
+      "turin"
+    ],
+    "keywords_exclude": [
+      "senior",
+      "lead",
+      "principal",
+      "manager",
+      "5+ anni",
+      "3+ anni",
+      "tempo indeterminato",
+      "partita iva"
+    ]
+  },
+  "real_skills": {
+    "programming": ["C", "Python", "Java", "SQL"],
+    "basic": ["RISC-V Assembly", "MATLAB"],
+    "tools": ["CLI", "Git", "GitHub"]
+  },
+  "forbidden_unverified_claims": [
+    "react",
+    "angular",
+    "vue",
+    "next.js",
+    "typescript",
+    "docker",
+    "kubernetes",
+    "aws",
+    "azure",
+    "gcp",
+    "spring boot",
+    "django",
+    "flask",
+    "fastapi",
+    "node.js",
+    "express",
+    "mongodb",
+    "redis",
+    "pytorch",
+    "tensorflow",
+    "rust",
+    "golang",
+    "kotlin",
+    "swift",
+    "c++",
+    "c#",
+    "php",
+    "graphql"
+  ],
+  "languages": ["Italiano (madrelingua)", "Inglese (B2)"],
+  "driving_license": "B",
+  "ai_disclosure_note": "Questa bozza è stata preparata con l'aiuto di un agente AI che ho progettato per gestire la ricerca durante gli esami; ogni invio viene controllato e approvato manualmente da me."
+}
